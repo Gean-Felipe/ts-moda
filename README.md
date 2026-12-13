@@ -1,32 +1,29 @@
-# TS Moda Masculina e Feminina
+# Welcome to your Lovable project
 
-Protótipo funcional de e-commerce contemporâneo desenvolvido para a marca **TS Moda Masculina e Feminina**.
+This project was built with [Lovable](https://lovable.dev).
 
-## Identidade Visual
-Derivada diretamente da análise real de pixels da logo oficial da TS, reinterpretada em tons claros e sofisticados:
-- **Marfim (`#F8F5EF`)** — Fundo principal
-- **Areia (`#EAE3D8`)** — Seções secundárias
-- **Champagne (`#D7B982`)** — Destaques suaves
-- **Dourado original (`#C2A36E`)** — Identidade e detalhes pontuais
-- **Taupe (`#A99B89`)** — Elementos secundários
-- **Marrom suave (`#817568`)** — Textos e contraste
-- **Marrom profundo (`#62594F`)** — Títulos e botões
-- **Branco (`#FFFFFF`)** — Cards e superfícies
+## Build with Lovable
 
-## Funcionalidades Demonstrativas
-- Cabeçalho editorial responsivo com busca instantânea, menu de departamentos e indicador do carrinho.
-- Página inicial com banner editorial, 12 categorias (6 masculinas e 6 femininas), produtos em destaque, lançamentos e ofertas demonstrativas.
-- Catálogo com filtros locais reais por categoria, tamanho, cor e faixa de preço, além de 5 opções de ordenação.
-- Página individual de produto com galeria interativa, validação obrigatória de tamanho/cor, quantidade e produtos relacionados.
-- Carrinho lateral funcional com persistência em `localStorage`, cálculo automático de subtotal/descontos e consulta opcional via WhatsApp `(81) 99406-6698`.
+Open your project in the [Lovable editor](https://lovable.dev) and keep building.
 
-## Execução Local
-```bash
-npm install
+- **Ship faster**: describe what you want to build and Lovable handles the code.
+- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
+- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+
+## Development
+
+Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+
+```sh
+git clone <this-repository-url>
+cd <repository-name>
+npm i
 npm run dev
 ```
 
-## Build de Produção
-```bash
-npm run build
-```
+## Built with
+
+- TanStack Start
+- TypeScript
+- React
+- Tailwind CSS
