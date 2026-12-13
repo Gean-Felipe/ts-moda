@@ -1,11 +1,11 @@
-import banner from "./fashion-banner.asset.json";
-import p0 from "./fashion-0.asset.json";
-import p1 from "./fashion-1.asset.json";
-import p2 from "./fashion-2.asset.json";
-import p3 from "./fashion-3.asset.json";
-import p4 from "./fashion-4.asset.json";
-import p5 from "./fashion-5.asset.json";
-import p6 from "./fashion-6.asset.json";
-import p7 from "./fashion-7.asset.json";
-export const bannerUrl = banner.url;
-export const productImages = [p0.url, p1.url, p2.url, p3.url, p4.url, p5.url, p6.url, p7.url];
+export const bannerUrl = "/images/banner.jpg";
+export const productImages = [
+  "/images/product-0.jpg",
+  "/images/product-1.jpg",
+  "/images/product-2.jpg",
+  "/images/product-3.jpg",
+  "/images/product-4.jpg",
+  "/images/product-5.jpg",
+  "/images/product-6.jpg",
+  "/images/product-7.jpg",
+];
